@@ -1444,5 +1444,28 @@ const data6: Protocol[] = [
     twitter: "ryoshiwithknife",
     listedAt: 1777600134
   },
+  {
+    id: "7776",
+    name: "Jade",
+    address: "solana:Cvx1KNrtcSu7nxC26gH2MNNLNXpEqAXni5YEuSStfJfh",
+    symbol: "JADE",
+    url: "https://jade.supply",
+    description:
+      "Jade is a Solana-native, fair-launch store-of-value protocol with on-chain mining, forked from ORE.",
+    chain: "Solana",
+    logo: `${baseIconsUrl}/jade.jpg`,
+    audits: "0",
+    gecko_id: null,
+    cmcId: null,
+    category: "Gamified Mining",
+    chains: ["Solana"],
+    module: "dummy.js",
+    twitter: "jadeprotocol",
+    forkedFromIds: ["6893"],
+    dimensions: {
+      fees: "jade",
+    },
+    listedAt: 1777824000
+  },
 ];
 export default data6;
